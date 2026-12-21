@@ -1,0 +1,3 @@
+RANDOM_STATE = 42
+CV_FOLDS = 5
+TARGET_COL = 'income'
